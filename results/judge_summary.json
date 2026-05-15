@@ -1,0 +1,62 @@
+[
+  {
+    "csv": "gemma-4-e4b__Q4_K_M__p1.csv",
+    "n_records": 100,
+    "n_extracted": 1390,
+    "n_judged": 59,
+    "n_correct": 55,
+    "n_partial": 0,
+    "n_wrong_type": 1,
+    "n_spurious": 0,
+    "n_missed_by_judge": 8,
+    "n_errors": 88,
+    "judge_accuracy": 0.9322,
+    "judge_soft_accuracy": 0.9322,
+    "out": "/home/alexey/Work/Otus/NER/results/judge/gemma-4-e4b__Q4_K_M.jsonl"
+  },
+  {
+    "csv": "gemma-4-e4b__UD-Q2_K_XL__p1.csv",
+    "n_records": 100,
+    "n_extracted": 1332,
+    "n_judged": 48,
+    "n_correct": 38,
+    "n_partial": 0,
+    "n_wrong_type": 10,
+    "n_spurious": 0,
+    "n_missed_by_judge": 17,
+    "n_errors": 85,
+    "judge_accuracy": 0.7917,
+    "judge_soft_accuracy": 0.7917,
+    "out": "/home/alexey/Work/Otus/NER/results/judge/gemma-4-e4b__UD-Q2_K_XL.jsonl"
+  },
+  {
+    "csv": "qwen3.5-9b__Q4_K_M__p1.csv",
+    "n_records": 100,
+    "n_extracted": 1572,
+    "n_judged": 8,
+    "n_correct": 8,
+    "n_partial": 0,
+    "n_wrong_type": 0,
+    "n_spurious": 0,
+    "n_missed_by_judge": 7,
+    "n_errors": 84,
+    "judge_accuracy": 1.0,
+    "judge_soft_accuracy": 1.0,
+    "out": "/home/alexey/Work/Otus/NER/results/judge/qwen3.5-9b__Q4_K_M.jsonl"
+  },
+  {
+    "csv": "qwen3.5-9b__UD-Q2_K_XL__p1.csv",
+    "n_records": 100,
+    "n_extracted": 1684,
+    "n_judged": 4,
+    "n_correct": 3,
+    "n_partial": 0,
+    "n_wrong_type": 0,
+    "n_spurious": 0,
+    "n_missed_by_judge": 0,
+    "n_errors": 93,
+    "judge_accuracy": 0.75,
+    "judge_soft_accuracy": 0.75,
+    "out": "/home/alexey/Work/Otus/NER/results/judge/qwen3.5-9b__UD-Q2_K_XL.jsonl"
+  }
+]

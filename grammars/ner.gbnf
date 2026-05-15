@@ -1,0 +1,19 @@
+# GBNF grammar for medical NER output.
+# Constrains llama.cpp output to a JSON array of {type, text} objects
+# where type is one of 6 fixed entity classes.
+
+root ::= ws "[" ws (entity (ws "," ws entity)*)? ws "]" ws
+
+entity ::= "{" ws
+           "\"type\"" ws ":" ws entity-type ws "," ws
+           "\"text\"" ws ":" ws string ws
+           "}"
+
+entity-type ::= "\"SYMPTOM\"" | "\"DIAGNOSIS\"" | "\"MEDICATION\"" | "\"DOSAGE\"" | "\"DURATION\"" | "\"SIDE_EFFECT\""
+
+string ::= "\"" (
+              [^"\\\x00-\x1F\x7F]
+            | "\\" (["\\/bfnrt] | "u" [0-9a-fA-F] [0-9a-fA-F] [0-9a-fA-F] [0-9a-fA-F])
+          )* "\""
+
+ws ::= [ \t\n]*

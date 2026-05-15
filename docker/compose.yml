@@ -1,0 +1,36 @@
+services:
+  llama:
+    image: ghcr.io/ggml-org/llama.cpp:server-cuda
+    container_name: llama-ner
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./models:/models:ro
+      - ../grammars:/grammars:ro
+    environment:
+      - LLAMA_ARG_HOST=0.0.0.0
+      - LLAMA_ARG_PORT=8080
+    command: >
+      --model /models/${MODEL_FILE}
+      --n-gpu-layers ${NGL:-99}
+      --ctx-size ${CTX:-8192}
+      --parallel ${PARALLEL:-1}
+      --cont-batching
+      --metrics
+      --threads ${THREADS:-4}
+      --batch-size ${BATCH_SIZE:-2048}
+      --ubatch-size ${UBATCH_SIZE:-512}
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8080/health"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+      start_period: 30s
+    restart: "no"

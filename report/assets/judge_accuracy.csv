@@ -1,0 +1,5 @@
+config,n_extracted,n_judged,n_correct,n_partial,n_wrong_type,n_spurious,n_errors,judge_accuracy,judge_soft_accuracy
+gemma-4-e4b / Q4_K_M,1390,949,884,6,35,4,2,0.9315,0.9347
+gemma-4-e4b / UD-Q2_K_XL,1332,701,624,5,42,12,14,0.8902,0.8937
+qwen3.5-9b / Q4_K_M,1572,647,572,4,51,2,19,0.8841,0.8872
+qwen3.5-9b / UD-Q2_K_XL,1684,676,582,11,48,13,20,0.8609,0.8691

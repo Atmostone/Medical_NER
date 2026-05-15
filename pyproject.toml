@@ -1,0 +1,29 @@
+[project]
+name = "ner-medical-dialogues"
+version = "0.1.0"
+description = "Medical-dialogue NER benchmark: Qwen3.5-9B + Gemma-4-E4B via llama.cpp, GLM-as-judge"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=1.40.0",
+    "python-dotenv>=1.0.0",
+    "datasets>=2.20.0",
+    "huggingface_hub>=0.24.0",
+    "httpx>=0.27.0",
+    "pandas>=2.2.0",
+    "matplotlib>=3.9.0",
+    "pynvml>=11.5.0",
+    "psutil>=5.9.0",
+    "tqdm>=4.66.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ner"]
+
+[dependency-groups]
+dev = [
+    "markdown>=3.10.2",
+]

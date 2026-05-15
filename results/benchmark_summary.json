@@ -1,0 +1,230 @@
+[
+  {
+    "model": "qwen3.5-9b",
+    "quant": "Q4_K_M",
+    "parallel": 1,
+    "n_records": 100,
+    "n_ok": 100,
+    "wall_seconds": 501.44,
+    "throughput_records_per_s": 0.199,
+    "throughput_tokens_per_s": 59.83,
+    "prompt_tokens_total": 112603,
+    "completion_tokens_total": 30001,
+    "monitor": {
+      "peak_vram_mb": 7996.0,
+      "peak_ram_mb": 171.5,
+      "avg_vram_mb": 7875.7,
+      "n_samples": 2505
+    },
+    "csv_path": "/home/alexey/Work/Otus/NER/results/extractions/qwen3.5-9b__Q4_K_M__p1.csv"
+  },
+  {
+    "model": "qwen3.5-9b",
+    "quant": "Q4_K_M",
+    "parallel": 2,
+    "n_records": 100,
+    "n_ok": 100,
+    "wall_seconds": 323.04,
+    "throughput_records_per_s": 0.31,
+    "throughput_tokens_per_s": 93.52,
+    "prompt_tokens_total": 112603,
+    "completion_tokens_total": 30211,
+    "monitor": {
+      "peak_vram_mb": 7958.0,
+      "peak_ram_mb": 170.6,
+      "avg_vram_mb": 7903.9,
+      "n_samples": 1614
+    },
+    "csv_path": "/home/alexey/Work/Otus/NER/results/extractions/qwen3.5-9b__Q4_K_M__p2.csv"
+  },
+  {
+    "model": "qwen3.5-9b",
+    "quant": "Q4_K_M",
+    "parallel": 4,
+    "n_records": 100,
+    "n_ok": 100,
+    "wall_seconds": 240.95,
+    "throughput_records_per_s": 0.415,
+    "throughput_tokens_per_s": 120.05,
+    "prompt_tokens_total": 112603,
+    "completion_tokens_total": 28926,
+    "monitor": {
+      "peak_vram_mb": 7918.3,
+      "peak_ram_mb": 170.7,
+      "avg_vram_mb": 7914.6,
+      "n_samples": 1204
+    },
+    "csv_path": "/home/alexey/Work/Otus/NER/results/extractions/qwen3.5-9b__Q4_K_M__p4.csv"
+  },
+  {
+    "model": "qwen3.5-9b",
+    "quant": "UD-Q2_K_XL",
+    "parallel": 1,
+    "n_records": 100,
+    "n_ok": 100,
+    "wall_seconds": 483.97,
+    "throughput_records_per_s": 0.207,
+    "throughput_tokens_per_s": 68.98,
+    "prompt_tokens_total": 112603,
+    "completion_tokens_total": 33385,
+    "monitor": {
+      "peak_vram_mb": 6438.4,
+      "peak_ram_mb": 171.2,
+      "avg_vram_mb": 6426.5,
+      "n_samples": 2418
+    },
+    "csv_path": "/home/alexey/Work/Otus/NER/results/extractions/qwen3.5-9b__UD-Q2_K_XL__p1.csv"
+  },
+  {
+    "model": "qwen3.5-9b",
+    "quant": "UD-Q2_K_XL",
+    "parallel": 2,
+    "n_records": 100,
+    "n_ok": 100,
+    "wall_seconds": 325.91,
+    "throughput_records_per_s": 0.307,
+    "throughput_tokens_per_s": 103.51,
+    "prompt_tokens_total": 112603,
+    "completion_tokens_total": 33734,
+    "monitor": {
+      "peak_vram_mb": 6390.1,
+      "peak_ram_mb": 171.2,
+      "avg_vram_mb": 6388.4,
+      "n_samples": 1628
+    },
+    "csv_path": "/home/alexey/Work/Otus/NER/results/extractions/qwen3.5-9b__UD-Q2_K_XL__p2.csv"
+  },
+  {
+    "model": "qwen3.5-9b",
+    "quant": "UD-Q2_K_XL",
+    "parallel": 4,
+    "n_records": 100,
+    "n_ok": 100,
+    "wall_seconds": 277.88,
+    "throughput_records_per_s": 0.36,
+    "throughput_tokens_per_s": 124.94,
+    "prompt_tokens_total": 112603,
+    "completion_tokens_total": 34719,
+    "monitor": {
+      "peak_vram_mb": 6391.2,
+      "peak_ram_mb": 171.3,
+      "avg_vram_mb": 6386.7,
+      "n_samples": 1388
+    },
+    "csv_path": "/home/alexey/Work/Otus/NER/results/extractions/qwen3.5-9b__UD-Q2_K_XL__p4.csv"
+  },
+  {
+    "model": "gemma-4-e4b",
+    "quant": "Q4_K_M",
+    "parallel": 1,
+    "n_records": 100,
+    "n_ok": 100,
+    "wall_seconds": 279.03,
+    "throughput_records_per_s": 0.358,
+    "throughput_tokens_per_s": 86.31,
+    "prompt_tokens_total": 110088,
+    "completion_tokens_total": 24083,
+    "monitor": {
+      "peak_vram_mb": 5796.2,
+      "peak_ram_mb": 171.8,
+      "avg_vram_mb": 5792.1,
+      "n_samples": 1394
+    },
+    "csv_path": "/home/alexey/Work/Otus/NER/results/extractions/gemma-4-e4b__Q4_K_M__p1.csv"
+  },
+  {
+    "model": "gemma-4-e4b",
+    "quant": "Q4_K_M",
+    "parallel": 2,
+    "n_records": 100,
+    "n_ok": 100,
+    "wall_seconds": 165.76,
+    "throughput_records_per_s": 0.603,
+    "throughput_tokens_per_s": 143.93,
+    "prompt_tokens_total": 110088,
+    "completion_tokens_total": 23857,
+    "monitor": {
+      "peak_vram_mb": 5794.6,
+      "peak_ram_mb": 171.8,
+      "avg_vram_mb": 5791.0,
+      "n_samples": 828
+    },
+    "csv_path": "/home/alexey/Work/Otus/NER/results/extractions/gemma-4-e4b__Q4_K_M__p2.csv"
+  },
+  {
+    "model": "gemma-4-e4b",
+    "quant": "Q4_K_M",
+    "parallel": 4,
+    "n_records": 100,
+    "n_ok": 100,
+    "wall_seconds": 129.84,
+    "throughput_records_per_s": 0.77,
+    "throughput_tokens_per_s": 184.33,
+    "prompt_tokens_total": 110088,
+    "completion_tokens_total": 23934,
+    "monitor": {
+      "peak_vram_mb": 5821.6,
+      "peak_ram_mb": 171.8,
+      "avg_vram_mb": 5818.2,
+      "n_samples": 649
+    },
+    "csv_path": "/home/alexey/Work/Otus/NER/results/extractions/gemma-4-e4b__Q4_K_M__p4.csv"
+  },
+  {
+    "model": "gemma-4-e4b",
+    "quant": "UD-Q2_K_XL",
+    "parallel": 1,
+    "n_records": 100,
+    "n_ok": 100,
+    "wall_seconds": 260.86,
+    "throughput_records_per_s": 0.383,
+    "throughput_tokens_per_s": 93.68,
+    "prompt_tokens_total": 110088,
+    "completion_tokens_total": 24437,
+    "monitor": {
+      "peak_vram_mb": 5071.6,
+      "peak_ram_mb": 171.7,
+      "avg_vram_mb": 4972.7,
+      "n_samples": 1303
+    },
+    "csv_path": "/home/alexey/Work/Otus/NER/results/extractions/gemma-4-e4b__UD-Q2_K_XL__p1.csv"
+  },
+  {
+    "model": "gemma-4-e4b",
+    "quant": "UD-Q2_K_XL",
+    "parallel": 2,
+    "n_records": 100,
+    "n_ok": 100,
+    "wall_seconds": 175.82,
+    "throughput_records_per_s": 0.569,
+    "throughput_tokens_per_s": 137.74,
+    "prompt_tokens_total": 110088,
+    "completion_tokens_total": 24217,
+    "monitor": {
+      "peak_vram_mb": 5322.9,
+      "peak_ram_mb": 171.7,
+      "avg_vram_mb": 5158.8,
+      "n_samples": 879
+    },
+    "csv_path": "/home/alexey/Work/Otus/NER/results/extractions/gemma-4-e4b__UD-Q2_K_XL__p2.csv"
+  },
+  {
+    "model": "gemma-4-e4b",
+    "quant": "UD-Q2_K_XL",
+    "parallel": 4,
+    "n_records": 100,
+    "n_ok": 100,
+    "wall_seconds": 138.29,
+    "throughput_records_per_s": 0.723,
+    "throughput_tokens_per_s": 176.57,
+    "prompt_tokens_total": 110088,
+    "completion_tokens_total": 24418,
+    "monitor": {
+      "peak_vram_mb": 5185.1,
+      "peak_ram_mb": 171.7,
+      "avg_vram_mb": 5142.1,
+      "n_samples": 691
+    },
+    "csv_path": "/home/alexey/Work/Otus/NER/results/extractions/gemma-4-e4b__UD-Q2_K_XL__p4.csv"
+  }
+]

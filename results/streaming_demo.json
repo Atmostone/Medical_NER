@@ -1,0 +1,15 @@
+{
+  "n_requested": 1000,
+  "n_ok": 1000,
+  "n_total": 1000,
+  "wall_seconds": 1460.91,
+  "records_per_s": 0.685,
+  "tokens_per_s": 179.07,
+  "concurrency": 4,
+  "monitor": {
+    "peak_vram_mb": 6345.1,
+    "peak_ram_mb": 261.3,
+    "avg_vram_mb": 6002.1,
+    "n_samples": 7297
+  }
+}
